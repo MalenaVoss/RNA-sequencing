@@ -12,6 +12,7 @@ SIF=/containers/apptainer/hisat2_samtools_408dfd02f175cd88.sif
 mkdir -p reference/hisat2_index
 gunzip -k reference/Mus_musculus.GRCm39.dna.primary_assembly.fa.gz
 
+#build hisat2
 apptainer exec --bind /data/ $SIF \
     hisat2-build -p 8 \
     reference/Mus_musculus.GRCm39.dna.primary_assembly.fa \
