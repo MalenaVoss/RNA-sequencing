@@ -21,8 +21,8 @@ Group definitions:
 | WT | Case | 5 |
 | WT | Control | 3 |
 | DKO | Case | 4 |
-| DKO | Control | 2 |
-| **Total**  | | **14** |
+| DKO | Control | 3 |
+| **Total**  | | **15** |
 
 ## Workflow and tools used 
 | Step | Description | Tool |  
